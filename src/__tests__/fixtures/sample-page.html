@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Acme Corp</title>
+    <meta name="description" content="Learn about Acme Corp, a leading technology company." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      // Google Analytics
+      window.dataLayer = window.dataLayer || [];
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">Acme Corp</div>
+      <nav>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div data-ai-hidden>
+      <div class="cookie-banner">
+        <p>We use cookies to improve your experience. <a href="/privacy">Privacy Policy</a></p>
+        <button>Accept All</button>
+        <button>Decline</button>
+      </div>
+    </div>
+
+    <main>
+      <h1>About Acme Corp</h1>
+      <p>
+        We are a technology company founded in 2010, dedicated to building
+        innovative software solutions for businesses worldwide.
+      </p>
+      <p>
+        Our mission is to empower developers with tools that help them ship
+        faster and more reliably.
+      </p>
+
+      <h2>Our Team</h2>
+      <p>We have a passionate team of engineers and designers working remotely across the globe.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Role</th>
+            <th>Location</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Alice Johnson</td>
+            <td>CEO</td>
+            <td>San Francisco</td>
+          </tr>
+          <tr>
+            <td>Bob Smith</td>
+            <td>CTO</td>
+            <td>New York</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Technology Stack</h2>
+      <p>We build with modern tools:</p>
+      <ul>
+        <li>Next.js for the frontend</li>
+        <li>Node.js for backend services</li>
+        <li>PostgreSQL for data storage</li>
+      </ul>
+
+      <h2>Getting Started</h2>
+      <p>Install our SDK using npm:</p>
+      <pre><code class="language-bash">npm install @acme/sdk</code></pre>
+
+      <p>Then initialize the client:</p>
+      <pre><code class="language-javascript">import { AcmeClient } from '@acme/sdk';
+const client = new AcmeClient({ apiKey: 'your-api-key' });
+await client.connect();</code></pre>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 Acme Corp. All rights reserved.</p>
+      <nav>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+    </footer>
+  </body>
+</html>
